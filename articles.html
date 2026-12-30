@@ -1,254 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Articles - Paul L Partwell</title>
-    <meta name="description" content="Explore Paul L Partwell's articles on AI psychology and satirical commentary about technology and society.">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selected Writing — Paul L Partwell</title>
+  <meta name="description" content="Selected published essays by Paul L Partwell on politics, human nature, philosophy, satire and technology.">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="index.html">Paul L Partwell</a>
-            </div>
-            <div class="nav-menu">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="about.html" class="nav-link">About</a>
-                <a href="articles.html" class="nav-link active">Articles</a>
-                <a href="https://medium.com/@emediazone55" class="nav-link" target="_blank">Medium</a>
-            </div>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Articles Header -->
-    <section class="articles-header">
-        <div class="container">
-            <h1>Articles & Commentary</h1>
-            <p>Exploring AI psychology and offering satirical commentary on our digital age</p>
-        </div>
-    </section>
-
-    <!-- Filter Section -->
-    <section class="filter-section">
-        <div class="container">
-            <div class="filter-controls">
-                <button class="filter-btn active" data-category="all">All Articles</button>
-                <button class="filter-btn" data-category="ai-psychology">AI Psychology</button>
-                <button class="filter-btn" data-category="satirical">Satirical Commentary</button>
-                <button class="filter-btn" data-category="technology">Technology</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Articles Grid -->
-    <section class="articles-section">
-        <div class="container">
-            <div class="articles-grid" id="articles-grid">
-                <!-- AI Psychology Articles -->
-                <article class="article-card" data-category="ai-psychology">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop" alt="AI Consciousness">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">AI Psychology</span>
-                        <h3>Understanding AI Consciousness: A Psychological Framework</h3>
-                        <p>Exploring the emerging patterns of consciousness in artificial intelligence systems through established psychological theories and cognitive science principles...</p>
-                        <div class="article-meta">
-                            <span class="article-date">March 15, 2024</span>
-                            <span class="article-read-time">8 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="satirical">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop" alt="AI Panic">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">Satirical Commentary</span>
-                        <h3>The Great AI Panic: Why Humans Fear Their Own Creations</h3>
-                        <p>A humorous take on society's relationship with artificial intelligence and our tendency to anthropomorphize technology while simultaneously fearing it...</p>
-                        <div class="article-meta">
-                            <span class="article-date">March 10, 2024</span>
-                            <span class="article-read-time">5 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="ai-psychology">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=250&fit=crop" alt="Cognitive Biases">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">AI Psychology</span>
-                        <h3>Machine Learning and Human Cognitive Biases</h3>
-                        <p>How artificial intelligence systems inherit and amplify human cognitive biases, and what this means for the future of AI development and deployment...</p>
-                        <div class="article-meta">
-                            <span class="article-date">March 5, 2024</span>
-                            <span class="article-read-time">12 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="satirical">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=250&fit=crop" alt="Digital Anthropomorphism">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">Satirical Commentary</span>
-                        <h3>Digital Anthropomorphism: Why We Give Personalities to Algorithms</h3>
-                        <p>An amusing exploration of humanity's irresistible urge to assign human characteristics to everything from chatbots to recommendation engines...</p>
-                        <div class="article-meta">
-                            <span class="article-date">February 28, 2024</span>
-                            <span class="article-read-time">6 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="technology">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=250&fit=crop" alt="Neural Networks">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">Technology</span>
-                        <h3>Neural Networks and the Illusion of Understanding</h3>
-                        <p>Examining how neural networks process information and the philosophical implications of machine 'understanding' versus pattern recognition...</p>
-                        <div class="article-meta">
-                            <span class="article-date">February 20, 2024</span>
-                            <span class="article-read-time">10 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="satirical">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400&h=250&fit=crop" alt="Tech Addiction">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">Satirical Commentary</span>
-                        <h3>The Smartphone Zombie Apocalypse: A Field Guide</h3>
-                        <p>A satirical field guide to identifying and understanding the various species of smartphone zombies that have taken over our cities and social spaces...</p>
-                        <div class="article-meta">
-                            <span class="article-date">February 15, 2024</span>
-                            <span class="article-read-time">7 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="ai-psychology">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=400&h=250&fit=crop" alt="AI Learning">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">AI Psychology</span>
-                        <h3>The Psychology of AI Learning: Patterns and Parallels</h3>
-                        <p>Drawing parallels between how artificial intelligence systems learn and human psychological learning processes, exploring similarities and differences...</p>
-                        <div class="article-meta">
-                            <span class="article-date">February 10, 2024</span>
-                            <span class="article-read-time">9 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="technology">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=400&h=250&fit=crop" alt="AI Ethics">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">Technology</span>
-                        <h3>AI Ethics: Beyond the Trolley Problem</h3>
-                        <p>Moving beyond simplistic ethical dilemmas to explore the complex moral landscape of artificial intelligence in real-world applications...</p>
-                        <div class="article-meta">
-                            <span class="article-date">February 5, 2024</span>
-                            <span class="article-read-time">11 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-
-                <article class="article-card" data-category="satirical">
-                    <div class="article-image">
-                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=250&fit=crop" alt="Social Media">
-                    </div>
-                    <div class="article-content">
-                        <span class="article-category">Satirical Commentary</span>
-                        <h3>Social Media Algorithms: The Puppet Masters We Invited In</h3>
-                        <p>A witty examination of how we've willingly handed over our attention and decision-making to algorithms that know us better than we know ourselves...</p>
-                        <div class="article-meta">
-                            <span class="article-date">January 30, 2024</span>
-                            <span class="article-read-time">6 min read</span>
-                        </div>
-                        <a href="https://medium.com/@emediazone55" class="article-link" target="_blank">Read on Medium</a>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Newsletter Section -->
-    <section class="newsletter-section">
-        <div class="container">
-            <div class="newsletter-content">
-                <h2>Stay Updated</h2>
-                <p>Get notified when new articles are published on AI psychology and satirical commentary</p>
-                <div class="newsletter-form">
-                    <input type="email" placeholder="Enter your email" class="newsletter-input">
-                    <button class="btn btn-primary">Subscribe</button>
-                </div>
-                <p class="newsletter-note">Or follow me on <a href="https://medium.com/@emediazone55" target="_blank">Medium</a> for regular updates</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Paul L Partwell</h3>
-                    <p>Author, AI Psychology Expert, and Satirical Commentator exploring the intersection of artificial intelligence and human psychology.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="articles.html">Articles</a></li>
-                        <li><a href="https://medium.com/@emediazone55" target="_blank">Medium</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Connect</h4>
-                    <div class="social-links">
-                        <a href="https://medium.com/@emediazone55" target="_blank"><i class="fab fa-medium"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Paul L Partwell. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="assets/js/main.js"></script>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="wordmark" href="index.html">Paul L Partwell</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="articles.html" aria-current="page">Selected writing</a><a href="about.html">About</a>
+        <a href="mailto:contact@paullpartwell.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="shell page-intro">
+    <p class="eyebrow">Essays by Paul L Partwell</p>
+    <h1>Selected writing</h1>
+    <p class="lede">Essays on politics, human nature, technology and the contradictions of ordinary life.</p>
+    <p class="access-note">Each link opens the original published essay. Member-only pieces are marked.</p>
+  </section>
+  <section class="shell section featured">
+    <div class="section-head"><h2>Start here</h2></div>
+    <div class="essay-grid"><article class="essay-card">
+    <p class="topic">Society &amp; politics</p>
+    <h3><a href="https://medium.com/@emediazone55/the-geography-of-belonging-54f53f27594e">The Geography of Belonging</a></h3>
+    <p class="summary">What happens to territorial identity when the communities that matter most to us no longer depend on geography?</p>
+    <p class="meta">Medium · 2026</p>
+    <a class="read-link" href="https://medium.com/@emediazone55/the-geography-of-belonging-54f53f27594e" aria-label="Read The Geography of Belonging on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">Politics &amp; institutions</p>
+    <h3><a href="https://medium.com/@emediazone55/every-war-begins-as-the-previous-one-1630b2664ca2">Every War Begins as the Previous One</a></h3>
+    <p class="summary">Why do leaders who acquire power through modern political methods revert to familiar military instruments when extending it abroad?</p>
+    <p class="meta">Medium · 2026</p>
+    <a class="read-link" href="https://medium.com/@emediazone55/every-war-begins-as-the-previous-one-1630b2664ca2" aria-label="Read Every War Begins as the Previous One on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">Philosophy &amp; geopolitics</p>
+    <h3><a href="https://medium.com/@emediazone55/the-dark-forest-is-full-of-humans-7e9e74ab82e9">The Dark Forest Is Full of Humans</a></h3>
+    <p class="summary">A challenge to the idea that extraterrestrial civilizations must share the fears, rivalries and assumptions of our own species.</p>
+    <p class="meta">Medium · 2026</p>
+    <a class="read-link" href="https://medium.com/@emediazone55/the-dark-forest-is-full-of-humans-7e9e74ab82e9" aria-label="Read The Dark Forest Is Full of Humans on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">Satire &amp; technology</p>
+    <h3><a href="https://medium.com/@emediazone55/de-laude-scriptorum-redux-a1e805f62115">De Laude Scriptorum Redux</a></h3>
+    <p class="summary">A fifteenth-century defense of handwritten manuscripts becomes a satire on the modern debate over machine-assisted writing.</p>
+    <p class="meta">Medium · 2026</p>
+    <a class="read-link" href="https://medium.com/@emediazone55/de-laude-scriptorum-redux-a1e805f62115" aria-label="Read De Laude Scriptorum Redux on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article></div>
+  </section>
+  <section class="shell section">
+    <div class="section-head"><h2>More selected essays</h2></div>
+    <div class="essay-grid"><article class="essay-card">
+    <p class="topic">Satire &amp; consciousness</p>
+    <h3><a href="https://medium.com/@emediazone55/the-ciles-of-imbe-274a0035e0fd">The Ciles of Imbe</a></h3>
+    <p class="summary">A speculative thought experiment about machine sentience, self-narration and the unlikely philosophical contribution of an insurance company.</p>
+    <p class="meta">Medium · 2026</p>
+    <a class="read-link" href="https://medium.com/@emediazone55/the-ciles-of-imbe-274a0035e0fd" aria-label="Read The Ciles of Imbe on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">The Human Illusion</p>
+    <h3><a href="https://medium.com/@emediazone55/the-illusion-of-choice-why-autonomy-feels-real-d4b2278da533">The Illusion of Choice — Why Autonomy Feels Real</a></h3>
+    <p class="summary">An essay from The Human Illusion series on agency, free will and our habit of reducing complex decisions to moral binaries.</p>
+    <p class="meta">Medium · 2025 · Member-only</p>
+    <a class="read-link" href="https://medium.com/@emediazone55/the-illusion-of-choice-why-autonomy-feels-real-d4b2278da533" aria-label="Read The Illusion of Choice — Why Autonomy Feels Real on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">Human nature</p>
+    <h3><a href="https://medium.com/illumination/the-gods-of-motorization-f81db92cd7af">The Gods of Motorization and Expectation</a></h3>
+    <p class="summary">A traffic jam in Manhattan becomes an examination of expectation and the disproportionate power of ordinary frustrations.</p>
+    <p class="meta">ILLUMINATION on Medium · 2026 · Member-only</p>
+    <a class="read-link" href="https://medium.com/illumination/the-gods-of-motorization-f81db92cd7af" aria-label="Read The Gods of Motorization and Expectation on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">Philosophy &amp; experience</p>
+    <h3><a href="https://medium.com/illumination/the-corgi-knows-something-you-dont-d35a53886ffe">The Corgi Knows Something You Don’t</a></h3>
+    <p class="summary">A corgi eating grass prompts a question about consciousness: can we meaningfully compare the richness of two different minds?</p>
+    <p class="meta">ILLUMINATION on Medium · 2026 · Member-only</p>
+    <a class="read-link" href="https://medium.com/illumination/the-corgi-knows-something-you-dont-d35a53886ffe" aria-label="Read The Corgi Knows Something You Don’t on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article>
+<article class="essay-card">
+    <p class="topic">Satire &amp; culture</p>
+    <h3><a href="https://medium.com/illumination/the-most-popular-attraction-at-pompeii-has-been-closed-for-2-000-years-00f198b471f2">The Most Popular Attraction at Pompeii Has Been Closed for 2,000 Years</a></h3>
+    <p class="summary">A queue at an ancient Roman brothel offers an unexpectedly revealing portrait of the modern tourist.</p>
+    <p class="meta">ILLUMINATION on Medium · 2026 · Member-only</p>
+    <a class="read-link" href="https://medium.com/illumination/the-most-popular-attraction-at-pompeii-has-been-closed-for-2-000-years-00f198b471f2" aria-label="Read The Most Popular Attraction at Pompeii Has Been Closed for 2,000 Years on Medium">Read essay <span aria-hidden="true">→</span></a>
+</article></div>
+  </section>
+  <section class="shell section closing">
+    <div><h2>Explore the archive</h2><p>More writing is available on Medium.</p></div>
+    <a class="button" href="https://medium.com/@emediazone55">Visit Medium <span aria-hidden="true">→</span></a>
+  </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="wordmark" href="index.html">Paul L Partwell</a><p>Author, essayist &amp; satirist</p></div>
+      <div class="footer-links">
+        <a href="articles.html">Selected writing</a>
+        <a href="https://medium.com/@emediazone55">Medium archive</a>
+        <a href="mailto:contact@paullpartwell.com">Email</a>
+      </div>
+      <p class="copyright">© Paul L Partwell</p>
+    </div>
+  </footer>
 </body>
 </html>
